@@ -10,7 +10,7 @@ export default defineConfig(({mode}) => {
   return {
     // 2. Set the base path for GitHub Pages
     // Replace 'eldhoweb' with your actual repository name
-    base: '/eldhoweb/', 
+    base: '/', 
 
     plugins: [react(), tailwindcss()],
     define: {
