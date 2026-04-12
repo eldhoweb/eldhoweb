@@ -475,14 +475,7 @@ const About = () => {
               </p>
             </div>
 
-            <a 
-              href="https://eldhomathewgeorge.com" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-accent font-medium mt-10 hover:opacity-70 transition-opacity"
-            >
-              See my developer portfolio <ArrowRight size={16} />
-            </a>
+
           </div>
 
           <div className="bg-white/5 border border-white/10 rounded-xl p-10 flex flex-col">
@@ -633,8 +626,8 @@ const Contact = () => {
               {[
                 { icon: <Phone size={18} />, label: "WhatsApp", value: `+${WHATSAPP_NUMBER}`, href: WHATSAPP_URL },
                 { icon: <Mail size={18} />, label: "Email", value: "eldhoweb@gmail.com", href: "mailto:eldhoweb@gmail.com" },
-                { icon: <MapPin size={18} />, label: "Location", value: "Kazhakkoottam, Thiruvananthapuram" },
-                { icon: <Globe size={18} />, label: "Portfolio", value: "eldhomathewgeorge.com", href: "https://eldhomathewgeorge.com" }
+                { icon: <MapPin size={18} />, label: "Location", value: "Kazhakkoottam, Thiruvananthapuram" }
+                
               ].map((item, idx) => (
                 <div key={idx} className="flex items-center gap-4">
                   <div className="w-11 h-11 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-white">
@@ -778,7 +771,6 @@ const Footer = () => {
             <div className="flex flex-col gap-3">
               <a href={WHATSAPP_URL} className="text-white/50 text-sm hover:text-white transition-colors">WhatsApp: +{WHATSAPP_NUMBER}</a>
               <a href="mailto:eldhoweb@gmail.com" className="text-white/50 text-sm hover:text-white transition-colors">Email: eldhoweb@gmail.com</a>
-              <a href="https://eldhomathewgeorge.com" target="_blank" className="text-white/50 text-sm hover:text-white transition-colors">Portfolio: eldhomathewgeorge.com</a>
             </div>
           </div>
         </div>
