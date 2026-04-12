@@ -133,7 +133,7 @@ const Hero = () => {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-lg md:text-xl text-muted leading-relaxed max-w-xl mb-10"
         >
-          I build premium websites for dental clinics, salons, and local businesses across Thiruvananthapuram. Starting ₹8,000. Pay only when you're completely satisfied.
+          I build premium websites for dental clinics, salons, and local businesses across Thiruvananthapuram. Starting ₹20,000. Pay only when you're completely satisfied.
         </motion.p>
 
         <motion.div 
@@ -172,7 +172,7 @@ const Hero = () => {
           className="pt-8 border-t border-border flex flex-wrap gap-10"
         >
           <div className="flex flex-col">
-            <span className="font-fraunces font-bold text-2xl text-ink">₹8,000</span>
+            <span className="font-fraunces font-bold text-2xl text-ink">₹20,000</span>
             <span className="text-xs text-muted">Starting price</span>
           </div>
           <div className="flex flex-col">
@@ -324,7 +324,7 @@ const Services = () => {
             </p>
             
             <div className="mt-12">
-              <p className="font-fraunces font-bold text-accent text-3xl mb-1">Starting from ₹8,000</p>
+              <p className="font-fraunces font-bold text-accent text-3xl mb-1">Starting from ₹20,000</p>
               <p className="text-sm text-white/50">Pay only after you're satisfied</p>
             </div>
           </div>
@@ -542,7 +542,7 @@ const Pricing = () => {
         <div className="max-w-xl mx-auto bg-white border-2 border-accent rounded-2xl p-10 md:p-12 shadow-xl shadow-accent/5">
           <div className="inline-block bg-accent text-white text-[10px] font-bold px-4 py-1 rounded-full mb-6 uppercase tracking-wider">Most Popular</div>
           <div className="flex items-baseline gap-1 mb-2">
-            <span className="font-fraunces font-black text-ink text-6xl md:text-7xl">₹8,000</span>
+            <span className="font-fraunces font-black text-ink text-6xl md:text-7xl">₹20,000</span>
           </div>
           <p className="text-sm text-muted mb-8">per website · one-time</p>
           
